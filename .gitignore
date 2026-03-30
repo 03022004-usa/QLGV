@@ -1,0 +1,66 @@
+# ==================== TỰ ĐỘNG IGNORE ====================
+
+# --- File extension bỏ qua ---
+*.txt
+*.sh
+*.md
+
+# --- Ngoại lệ: giữ lại ---
+!taikhoan.txt
+
+# --- Dependencies ---
+node_modules/
+
+# --- Build output ---
+dist/
+dist-ssr/
+build/
+out/
+
+# --- IDE & Editor ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment & Secret ---
+.env
+.env.local
+.env.production
+*.pem
+*.key
+credentials.json
+
+# --- Log & Cache ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+.cache/
+.temp/
+.tmp/
+
+# --- Uploads (giữ thư mục, bỏ file) ---
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+
+# --- Test & Coverage ---
+coverage/
+.nyc_output/
+
+# --- Misc ---
+*.local
+nul

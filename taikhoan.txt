@@ -1,0 +1,17 @@
+========================================
+  THÔNG TIN TÀI KHOẢN - EduAssess
+========================================
+
+--- QUẢN TRỊ VIÊN (ADMIN) ---
+Tài khoản đăng nhập:
+  
+     Vai trò           Email           Mật khẩu  
+  
+   Admin        admin@eduassess.vn    admin123   
+  
+   Giáo viên 1  nguyenvana@gmail.com  teacher123 
+  
+   Giáo viên 2  tranthib@gmail.com    teacher123 
+  
+   Giáo viên 3  leminhc@gmail.com     teacher123 
+
